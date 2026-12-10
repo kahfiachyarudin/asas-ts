@@ -1,7 +1,7 @@
-import PeminatanFormTS from "./PeminatanFormTS";
+import FormTS from "./FormTS";
 
 export default function App() {
   return (
-    <PeminatanFormTS />
+    <FormTS />
   );
 }
